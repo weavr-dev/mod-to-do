@@ -3,10 +3,10 @@
   "id": "to-do",
   "name": {"en": "To do", "tr": "Yapılacaklar"},
   "about": {
-    "en": "A list for each workspace. One press gives an item to the agent in front.",
-    "tr": "Her çalışma alanı için bir liste. Tek tıkla bir madde öndeki ajana verilir."
+    "en": "A to-do list for each workspace, beside the terminals. One press gives an item to the agent in front.",
+    "tr": "Her çalışma alanı için terminallerin yanında bir yapılacaklar listesi. Tek tıkla bir madde öndeki ajana verilir."
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "weavr-dev",
   "home": "https://github.com/weavr-dev/mod-to-do",
   "panel": {"side": "right", "size": 300},
